@@ -33,6 +33,7 @@ Our research advances **visual reasoning and embodied intelligence**, with a foc
 * 🔍 **[VLX-Seek](https://github.com/om-ai-lab/VLX-Seek)**: Fine-grained visual perception and grounding for physical AI. 
 * 🚗 **[VLX-Go](https://github.com/om-ai-lab/VLX-Go)**: Efficient general-purpose embodied navigation in the wild.
 * 🤔 **[VLX-VR](https://github.com/om-ai-lab/VLX-VR)**: An agentic video reasoning model for videos of any length.
+* 🧠 **[VLX-Decide](https://github.com/om-ai-lab/VLX-Decide)**: A system one decision model for multimodal agents. **(NEW!)**
 
 ## 🚀 Core Research Tracks
 
