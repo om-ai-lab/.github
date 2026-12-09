@@ -10,9 +10,9 @@
 
 *Building the foundational brains for the physical world.*
 
-<img width="2400" height="1000" alt="iwEcAqNwbmcDAQTRCWAF0QPoBrBwQPwBWF-Z-wrOasiFLvEAB9IStBpgCAAJomltCgAL0gAXrsU" src="https://github.com/user-attachments/assets/19203540-4300-4aa0-9920-f554e2e1fc80" />
+<img width="1672" height="941" alt="iwEcAqNwbmcDAQTRBogF0QOtBrA1pQROrGop3wrmvmUpHCQAB9IStBpgCAAJomltCgAL0gAdA6s" src="https://github.com/user-attachments/assets/71656945-ff6c-4406-ab9d-d51c1b3b8732" />
 
-[Try the Model, Click to register now!](https://platform.om-ai.com/#/models?modelId=VLX-Seek-1.6-3B)
+[Try the model now!](https://platform.om-ai.com)
 
 
 </div>
